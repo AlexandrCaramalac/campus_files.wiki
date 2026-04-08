@@ -24,6 +24,7 @@ Dabei sollen Dozenten bewusst ausgeschlossen werden, um Privatsphäre zu ermögl
                   > Professoren (Sympathie, Sprechtempo, usw.)
                   > Module (Schwierigkeitsgrad, Zeitaufwand usw.)
 •	Feature: Anki Karteikarten zum Austausch mit einbinden
+
 Weitere Features ggf. möglich
 
 
